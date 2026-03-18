@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.png
+*.pth
+.env
+dashboard_log.txt
+streamlit_log.txt
+venv/
+.venv/
